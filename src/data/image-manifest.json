@@ -1,0 +1,133 @@
+{
+  "remorquage-voiture-nice": {
+    "src": "/images/remorquage-voiture-nice-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "depanneuse-nuit-nice": {
+    "src": "/images/depanneuse-nuit-nice-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "voiture-blanche-plateau-depanneuse": {
+    "src": "/images/voiture-blanche-plateau-depanneuse-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "utilitaire-plateau-depanneuse-nice": {
+    "src": "/images/utilitaire-plateau-depanneuse-nice-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "rapatriement-voiture-sport-plateau": {
+    "src": "/images/rapatriement-voiture-sport-plateau-800.webp",
+    "width": 800,
+    "height": 450,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "chargement-voiture-sport-depanneuse": {
+    "src": "/images/chargement-voiture-sport-depanneuse-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "transport-minibus-depanneuse": {
+    "src": "/images/transport-minibus-depanneuse-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "remorquage-scooter-nuit-nice": {
+    "src": "/images/remorquage-scooter-nuit-nice-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "changement-roue-depannage": {
+    "src": "/images/changement-roue-depannage-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "gardiennage-vehicule-local-ferme": {
+    "src": "/images/gardiennage-vehicule-local-ferme-800.webp",
+    "width": 800,
+    "height": 500,
+    "widths": [
+      320,
+      640,
+      800
+    ]
+  },
+  "voiture-accidentee-depanneuse": {
+    "src": "/images/voiture-accidentee-depanneuse-1600.webp",
+    "width": 1920,
+    "height": 900,
+    "widths": [
+      320,
+      640,
+      1024,
+      1600
+    ]
+  },
+  "enlevement-vehicule-accidente": {
+    "src": "/images/enlevement-vehicule-accidente-1600.webp",
+    "width": 1920,
+    "height": 900,
+    "widths": [
+      320,
+      640,
+      1024,
+      1600
+    ]
+  },
+  "logo-depanneur-express": {
+    "src": "/images/logo-depanneur-express-256.webp",
+    "width": 661,
+    "height": 624,
+    "widths": [
+      128,
+      256
+    ]
+  }
+}

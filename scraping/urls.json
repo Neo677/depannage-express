@@ -1,0 +1,318 @@
+[
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/bundles/webtoolmap/img/marker-icon-black.png",
+    "pages": [
+      "/",
+      "/contact"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/bundles/webtoolmap/img/marker-icon-red.png",
+    "pages": [
+      "/",
+      "/contact"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/bundles/webtoolmap/img/marker-shadow.png",
+    "pages": [
+      "/",
+      "/contact"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_600/userfiles/72391/changement%20de%20roue%20%C3%A0%20Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_600/userfiles/72391/D%C3%A9panneur%20auto%20%C3%A0%20Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_600/userfiles/72391/panne%20auto%20depannage%20%C3%A0%20Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_600/userfiles/72391/service%20de%20remorquage%20%C3%A0%20Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_webp_600/userfiles/72391/changement%20de%20roue%20%C3%A0%20Nice.webp",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_webp_600/userfiles/72391/D%C3%A9panneur%20auto%20%C3%A0%20Nice.webp",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_webp_600/userfiles/72391/panne%20auto%20depannage%20%C3%A0%20Nice.webp",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_webp_600/userfiles/72391/service%20de%20remorquage%20%C3%A0%20Nice.webp",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/map_logo_webp/userfiles/72391/Logo-map-d%C3%A9panneur-express.webp",
+    "pages": [
+      "/",
+      "/contact"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/map_logo/userfiles/72391/Logo-map-d%C3%A9panneur-express.png",
+    "pages": [
+      "/",
+      "/contact"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Adresse.png",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Autres-services.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Changement-de-pneus%C2%A0%C3%A0-Nice%C2%A0.jpg",
+    "pages": [
+      "/autres-services"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/changement%20de%20roue%20%C3%A0%20Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/D%C3%A9pannage%20en%20urgence%20%C3%A0%20Nice.webp",
+    "pages": [
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/D%C3%A9panneur%20auto%20%C3%A0%20Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/D%C3%A9panneurs-automobiles-%C3%A0-Nice%C2%A0.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Des-pi%C3%A8ces-d%C3%A9tach%C3%A9es-%C3%A0-Nice%C2%A0.jpg",
+    "pages": [
+      "/service-de-depannage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Devis%20gratuit.png",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Disponibilit%C3%A9%2024-24.png",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Entretien%20d%27une%20voiture%20%C3%A0%20Nice.webp",
+    "pages": [
+      "/service-de-depannage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/gardiennage.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/icone-adresse.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-facebook.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-gmb.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-google-mybusiness.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-t%C3%A9l%C3%A9phone-portable.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-Whatsapp.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Lavage-automobile%C2%A0%C3%A0-Nice%C2%A0.jpg",
+    "pages": [
+      "/autres-services"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Logo-map-d%C3%A9panneur-express.png",
+    "pages": [
+      "/",
+      "/contact"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Logo%20d%27un%20Sp%C3%A9cialiste%20du%20remorquage%20courte%20et%20longue%20distance%20%C3%A0%20nice.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/panne%20auto%20depannage%20%C3%A0%20Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Prix%20comp%C3%A9titifs.png",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/rapide.png",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Remorquage-de-v%C3%A9hicules-sur-longues-distances-%C3%A0-Nice%C2%A0.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Remorquage-de-v%C3%A9hicules%C2%A0-%C3%A0-Nice.webp",
+    "pages": [
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Remorquage%20%C3%A0%20nice.webp",
+    "pages": [
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/S%C3%A9curit%C3%A9%20automobile-%C3%A0-Nice.webp",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Service-de-d%C3%A9pannage.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Service-de-gardiennage--%C3%A0-Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Service-de-transport-%C3%A0-Nice.webp",
+    "pages": [
+      "/service-de-remorquage"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Service%20de%20remorquage.webp",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/service%20de%20remorquage%20%C3%A0%20Nice.jpg",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Zone-d%E2%80%99intervention.png",
+    "pages": [
+      "/"
+    ]
+  }
+]

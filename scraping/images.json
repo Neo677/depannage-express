@@ -1,0 +1,660 @@
+[
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/bundles/webtoolmap/img/marker-icon-black.png",
+    "originalName": "marker-icon-black.png",
+    "localFile": "scraping/raw/marker-icon-black.png",
+    "pages": [
+      "/",
+      "/contact"
+    ],
+    "status": "ok",
+    "width": 25,
+    "height": 41,
+    "format": "png",
+    "bytes": 1523,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/bundles/webtoolmap/img/marker-icon-red.png",
+    "originalName": "marker-icon-red.png",
+    "localFile": "scraping/raw/marker-icon-red.png",
+    "pages": [
+      "/",
+      "/contact"
+    ],
+    "status": "ok",
+    "width": 25,
+    "height": 41,
+    "format": "png",
+    "bytes": 1870,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/bundles/webtoolmap/img/marker-shadow.png",
+    "originalName": "marker-shadow.png",
+    "localFile": "scraping/raw/marker-shadow.png",
+    "pages": [
+      "/",
+      "/contact"
+    ],
+    "status": "ok",
+    "width": 41,
+    "height": 41,
+    "format": "png",
+    "bytes": 618,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_600/userfiles/72391/changement%20de%20roue%20%C3%A0%20Nice.jpg",
+    "originalName": "changement de roue à Nice.jpg",
+    "localFile": "scraping/raw/auto_tmb_600--changement-de-roue-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 600,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 212179,
+    "ignored": "variante redimensionnée par Local.fr (auto_tmb_600) d'une image déjà récupérée"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_600/userfiles/72391/D%C3%A9panneur%20auto%20%C3%A0%20Nice.jpg",
+    "originalName": "Dépanneur auto à Nice.jpg",
+    "localFile": "scraping/raw/auto_tmb_600--depanneur-auto-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 600,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 246277,
+    "ignored": "variante redimensionnée par Local.fr (auto_tmb_600) d'une image déjà récupérée"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_600/userfiles/72391/panne%20auto%20depannage%20%C3%A0%20Nice.jpg",
+    "originalName": "panne auto depannage à Nice.jpg",
+    "localFile": "scraping/raw/auto_tmb_600--panne-auto-depannage-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 600,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 292250,
+    "ignored": "variante redimensionnée par Local.fr (auto_tmb_600) d'une image déjà récupérée"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_600/userfiles/72391/service%20de%20remorquage%20%C3%A0%20Nice.jpg",
+    "originalName": "service de remorquage à Nice.jpg",
+    "localFile": "scraping/raw/auto_tmb_600--service-de-remorquage-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 600,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 322371,
+    "ignored": "variante redimensionnée par Local.fr (auto_tmb_600) d'une image déjà récupérée"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_webp_600/userfiles/72391/changement%20de%20roue%20%C3%A0%20Nice.webp",
+    "originalName": "changement de roue à Nice.webp",
+    "localFile": "scraping/raw/auto_tmb_webp_600--changement-de-roue-a-nice.webp",
+    "pages": [
+      "/"
+    ],
+    "status": "failed",
+    "error": "curl: (22) The requested URL returned error: 403",
+    "ignored": "variante générée par Local.fr (auto_tmb_webp_600) refusée par le serveur ; l'original est récupéré"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_webp_600/userfiles/72391/D%C3%A9panneur%20auto%20%C3%A0%20Nice.webp",
+    "originalName": "Dépanneur auto à Nice.webp",
+    "localFile": "scraping/raw/auto_tmb_webp_600--depanneur-auto-a-nice.webp",
+    "pages": [
+      "/"
+    ],
+    "status": "failed",
+    "error": "curl: (22) The requested URL returned error: 403",
+    "ignored": "variante générée par Local.fr (auto_tmb_webp_600) refusée par le serveur ; l'original est récupéré"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_webp_600/userfiles/72391/panne%20auto%20depannage%20%C3%A0%20Nice.webp",
+    "originalName": "panne auto depannage à Nice.webp",
+    "localFile": "scraping/raw/auto_tmb_webp_600--panne-auto-depannage-a-nice.webp",
+    "pages": [
+      "/"
+    ],
+    "status": "failed",
+    "error": "curl: (22) The requested URL returned error: 403",
+    "ignored": "variante générée par Local.fr (auto_tmb_webp_600) refusée par le serveur ; l'original est récupéré"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/auto_tmb_webp_600/userfiles/72391/service%20de%20remorquage%20%C3%A0%20Nice.webp",
+    "originalName": "service de remorquage à Nice.webp",
+    "localFile": "scraping/raw/auto_tmb_webp_600--service-de-remorquage-a-nice.webp",
+    "pages": [
+      "/"
+    ],
+    "status": "failed",
+    "error": "curl: (22) The requested URL returned error: 403",
+    "ignored": "variante générée par Local.fr (auto_tmb_webp_600) refusée par le serveur ; l'original est récupéré"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/map_logo_webp/userfiles/72391/Logo-map-d%C3%A9panneur-express.webp",
+    "originalName": "Logo-map-dépanneur-express.webp",
+    "localFile": "scraping/raw/map_logo_webp--logo-map-depanneur-express.webp",
+    "pages": [
+      "/",
+      "/contact"
+    ],
+    "status": "ok",
+    "width": 100,
+    "height": 100,
+    "format": "webp",
+    "bytes": 2892,
+    "ignored": "variante redimensionnée par Local.fr (map_logo_webp) d'une image déjà récupérée"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/media/cache/map_logo/userfiles/72391/Logo-map-d%C3%A9panneur-express.png",
+    "originalName": "Logo-map-dépanneur-express.png",
+    "localFile": "scraping/raw/map_logo--logo-map-depanneur-express.png",
+    "pages": [
+      "/",
+      "/contact"
+    ],
+    "status": "ok",
+    "width": 100,
+    "height": 100,
+    "format": "png",
+    "bytes": 14665,
+    "ignored": "variante redimensionnée par Local.fr (map_logo) d'une image déjà récupérée"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Adresse.png",
+    "originalName": "Adresse.png",
+    "localFile": "scraping/raw/adresse.png",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 32,
+    "height": 32,
+    "format": "png",
+    "bytes": 1421,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Autres-services.jpg",
+    "originalName": "Autres-services.jpg",
+    "localFile": "scraping/raw/autres-services.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 1024,
+    "height": 683,
+    "format": "jpeg",
+    "bytes": 274469
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Changement-de-pneus%C2%A0%C3%A0-Nice%C2%A0.jpg",
+    "originalName": "Changement-de-pneus à-Nice .jpg",
+    "localFile": "scraping/raw/changement-de-pneus-a-nice.jpg",
+    "pages": [
+      "/autres-services"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 124263
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/changement%20de%20roue%20%C3%A0%20Nice.jpg",
+    "originalName": "changement de roue à Nice.jpg",
+    "localFile": "scraping/raw/changement-de-roue-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 116078
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/D%C3%A9pannage%20en%20urgence%20%C3%A0%20Nice.webp",
+    "originalName": "Dépannage en urgence à Nice.webp",
+    "localFile": "scraping/raw/depannage-en-urgence-a-nice.webp",
+    "pages": [
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "webp",
+    "bytes": 40822
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/D%C3%A9panneur%20auto%20%C3%A0%20Nice.jpg",
+    "originalName": "Dépanneur auto à Nice.jpg",
+    "localFile": "scraping/raw/depanneur-auto-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 149052
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/D%C3%A9panneurs-automobiles-%C3%A0-Nice%C2%A0.jpg",
+    "originalName": "Dépanneurs-automobiles-à-Nice .jpg",
+    "localFile": "scraping/raw/depanneurs-automobiles-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 1920,
+    "height": 900,
+    "format": "jpeg",
+    "bytes": 1024988
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Des-pi%C3%A8ces-d%C3%A9tach%C3%A9es-%C3%A0-Nice%C2%A0.jpg",
+    "originalName": "Des-pièces-détachées-à-Nice .jpg",
+    "localFile": "scraping/raw/des-pieces-detachees-a-nice.jpg",
+    "pages": [
+      "/service-de-depannage"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 213834
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Devis%20gratuit.png",
+    "originalName": "Devis gratuit.png",
+    "localFile": "scraping/raw/devis-gratuit.png",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 128,
+    "height": 128,
+    "format": "png",
+    "bytes": 837,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Disponibilit%C3%A9%2024-24.png",
+    "originalName": "Disponibilité 24-24.png",
+    "localFile": "scraping/raw/disponibilite-24-24.png",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 128,
+    "height": 128,
+    "format": "png",
+    "bytes": 2045,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Entretien%20d%27une%20voiture%20%C3%A0%20Nice.webp",
+    "originalName": "Entretien d'une voiture à Nice.webp",
+    "localFile": "scraping/raw/entretien-d-une-voiture-a-nice.webp",
+    "pages": [
+      "/service-de-depannage"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "webp",
+    "bytes": 51958
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/gardiennage.jpg",
+    "originalName": "gardiennage.jpg",
+    "localFile": "scraping/raw/gardiennage.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 1024,
+    "height": 683,
+    "format": "jpeg",
+    "bytes": 131691
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/icone-adresse.png",
+    "originalName": "icone-adresse.png",
+    "localFile": "scraping/raw/icone-adresse.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 169,
+    "height": 169,
+    "format": "png",
+    "bytes": 3837,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-facebook.png",
+    "originalName": "Icone-facebook.png",
+    "localFile": "scraping/raw/icone-facebook.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 64,
+    "height": 64,
+    "format": "png",
+    "bytes": 2092,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-gmb.png",
+    "originalName": "Icone-gmb.png",
+    "localFile": "scraping/raw/icone-gmb.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 64,
+    "height": 64,
+    "format": "png",
+    "bytes": 2543,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-google-mybusiness.png",
+    "originalName": "Icone-google-mybusiness.png",
+    "localFile": "scraping/raw/icone-google-mybusiness.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 64,
+    "height": 64,
+    "format": "png",
+    "bytes": 2552,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-t%C3%A9l%C3%A9phone-portable.png",
+    "originalName": "Icone-téléphone-portable.png",
+    "localFile": "scraping/raw/icone-telephone-portable.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 64,
+    "height": 64,
+    "format": "png",
+    "bytes": 2099,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Icone-Whatsapp.png",
+    "originalName": "Icone-Whatsapp.png",
+    "localFile": "scraping/raw/icone-whatsapp.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 64,
+    "height": 64,
+    "format": "png",
+    "bytes": 5439,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Lavage-automobile%C2%A0%C3%A0-Nice%C2%A0.jpg",
+    "originalName": "Lavage-automobile à-Nice .jpg",
+    "localFile": "scraping/raw/lavage-automobile-a-nice.jpg",
+    "pages": [
+      "/autres-services"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 139319
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Logo-map-d%C3%A9panneur-express.png",
+    "originalName": "Logo-map-dépanneur-express.png",
+    "localFile": "scraping/raw/logo-map-depanneur-express.png",
+    "pages": [
+      "/",
+      "/contact"
+    ],
+    "status": "ok",
+    "width": 250,
+    "height": 250,
+    "format": "png",
+    "bytes": 37511
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Logo%20d%27un%20Sp%C3%A9cialiste%20du%20remorquage%20courte%20et%20longue%20distance%20%C3%A0%20nice.png",
+    "originalName": "Logo d'un Spécialiste du remorquage courte et longue distance à nice.png",
+    "localFile": "scraping/raw/logo-d-un-specialiste-du-remorquage-courte-et-longue-distance-a-nice.png",
+    "pages": [
+      "/",
+      "/autres-services",
+      "/contact",
+      "/service-de-depannage",
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 661,
+    "height": 624,
+    "format": "png",
+    "bytes": 46239
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/panne%20auto%20depannage%20%C3%A0%20Nice.jpg",
+    "originalName": "panne auto depannage à Nice.jpg",
+    "localFile": "scraping/raw/panne-auto-depannage-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 186989
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Prix%20comp%C3%A9titifs.png",
+    "originalName": "Prix compétitifs.png",
+    "localFile": "scraping/raw/prix-competitifs.png",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 128,
+    "height": 128,
+    "format": "png",
+    "bytes": 2425,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/rapide.png",
+    "originalName": "rapide.png",
+    "localFile": "scraping/raw/rapide.png",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 128,
+    "height": 128,
+    "format": "png",
+    "bytes": 3688,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Remorquage-de-v%C3%A9hicules-sur-longues-distances-%C3%A0-Nice%C2%A0.jpg",
+    "originalName": "Remorquage-de-véhicules-sur-longues-distances-à-Nice .jpg",
+    "localFile": "scraping/raw/remorquage-de-vehicules-sur-longues-distances-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 450,
+    "format": "jpeg",
+    "bytes": 178029
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Remorquage-de-v%C3%A9hicules%C2%A0-%C3%A0-Nice.webp",
+    "originalName": "Remorquage-de-véhicules -à-Nice.webp",
+    "localFile": "scraping/raw/remorquage-de-vehicules-a-nice.webp",
+    "pages": [
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "webp",
+    "bytes": 69438
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Remorquage%20%C3%A0%20nice.webp",
+    "originalName": "Remorquage à nice.webp",
+    "localFile": "scraping/raw/remorquage-a-nice.webp",
+    "pages": [
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 1920,
+    "height": 900,
+    "format": "webp",
+    "bytes": 135382
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/S%C3%A9curit%C3%A9%20automobile-%C3%A0-Nice.webp",
+    "originalName": "Sécurité automobile-à-Nice.webp",
+    "localFile": "scraping/raw/securite-automobile-a-nice.webp",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 1920,
+    "height": 900,
+    "format": "webp",
+    "bytes": 57948
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Service-de-d%C3%A9pannage.jpg",
+    "originalName": "Service-de-dépannage.jpg",
+    "localFile": "scraping/raw/service-de-depannage.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 1024,
+    "height": 683,
+    "format": "jpeg",
+    "bytes": 230900
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Service-de-gardiennage--%C3%A0-Nice.jpg",
+    "originalName": "Service-de-gardiennage--à-Nice.jpg",
+    "localFile": "scraping/raw/service-de-gardiennage-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 74614
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Service-de-transport-%C3%A0-Nice.webp",
+    "originalName": "Service-de-transport-à-Nice.webp",
+    "localFile": "scraping/raw/service-de-transport-a-nice.webp",
+    "pages": [
+      "/service-de-remorquage"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "webp",
+    "bytes": 81480
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Service%20de%20remorquage.webp",
+    "originalName": "Service de remorquage.webp",
+    "localFile": "scraping/raw/service-de-remorquage.webp",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 1024,
+    "height": 683,
+    "format": "webp",
+    "bytes": 33390
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/service%20de%20remorquage%20%C3%A0%20Nice.jpg",
+    "originalName": "service de remorquage à Nice.jpg",
+    "localFile": "scraping/raw/service-de-remorquage-a-nice.jpg",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 800,
+    "height": 500,
+    "format": "jpeg",
+    "bytes": 182461
+  },
+  {
+    "url": "https://local-fr-public.s3.eu-west-3.amazonaws.com/prod/webtool/userfiles/72391/Zone-d%E2%80%99intervention.png",
+    "originalName": "Zone-d’intervention.png",
+    "localFile": "scraping/raw/zone-d-intervention.png",
+    "pages": [
+      "/"
+    ],
+    "status": "ok",
+    "width": 60,
+    "height": 60,
+    "format": "png",
+    "bytes": 1965,
+    "ignored": "icône ou pictogramme générique Local.fr"
+  }
+]
